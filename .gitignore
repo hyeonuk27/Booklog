@@ -1,0 +1,37 @@
+# ===============================================================
+#  Global Git Ignore for Booklog Project (Backend + Frontend + Android)
+# ===============================================================
+
+# OS / System Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Build & Gradle
+build/
+.gradle/
+out/
+target/
+
+# Node (Frontend)
+node_modules/
+dist/
+
+# Android
+local.properties
+*.log
+
+# Docker / Secrets
+.env
+.env.*
+docker-compose.override.yml
+
+# Logs / Temp
+*.log
+logs/
+tmp/
+.cache/
